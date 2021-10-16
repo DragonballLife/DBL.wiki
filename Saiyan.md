@@ -1,1 +1,1 @@
-s
+This page is not set up yet.
