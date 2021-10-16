@@ -1,8 +1,4 @@
   * [Home](https://github.com/DragonballLife/DBL/wiki)
-  * [Crafting](https://github.com/DragonballLife/DBL/wiki/Crafting)
-    * [Engineering](https://github.com/DragonballLife/DBL/wiki/Engineering)
-    * [Tailoring](https://github.com/DragonballLife/DBL/wiki/Tailoring)
-    * [Cooking](https://github.com/DragonballLife/DBL/wiki/Cooking)
   * [Unlimited-Races](https://github.com/DragonballLife/DBL/wiki/Races)
     * [Saiyan](https://github.com/DragonballLife/DBL/wiki/Saiyan)
     * [Earthling](https://github.com/DragonballLife/DBL/wiki/Earthling)
@@ -16,5 +12,12 @@
     * [Sphynx](https://github.com/DragonballLife/DBL/wiki/Sphynx)
     * [Bio Android](https://github.com/DragonballLife/DBL/wiki/BioAndroid)
     * [Majin](https://github.com/DragonballLife/DBL/wiki/Majin)
+  * [Crafting](https://github.com/DragonballLife/DBL/wiki/Crafting)
+    * [Engineering](https://github.com/DragonballLife/DBL/wiki/Engineering)
+    * [Tinkering](https://github.com/DragonballLife/DBL/wiki/Tinkering)
+    * [Tailoring](https://github.com/DragonballLife/DBL/wiki/Tailoring)
+    * [Farming](https://github.com/DragonballLife/DBL/wiki/Farming)
+    * [Cooking](https://github.com/DragonballLife/DBL/wiki/Cooking)
+    * [Fishing](https://github.com/DragonballLife/DBL/wiki/Fishing)
 
 [//]: # 
