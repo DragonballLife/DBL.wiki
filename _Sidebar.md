@@ -3,9 +3,18 @@
     * [Engineering](https://github.com/DragonballLife/DBL/wiki/Engineering)
     * [Tailoring](https://github.com/DragonballLife/DBL/wiki/Tailoring)
     * [Cooking](https://github.com/DragonballLife/DBL/wiki/Cooking)
-  * [Races](https://github.com/DragonballLife/DBL/wiki/Races)
+  * [Unlimited-Races](https://github.com/DragonballLife/DBL/wiki/Races)
     * [Saiyan](https://github.com/DragonballLife/DBL/wiki/Saiyan)
-      * [Example3](https://github.com/DragonballLife/DBL/wiki/Saiyan)
-
+    * [Earthling](https://github.com/DragonballLife/DBL/wiki/Earthling)
+    * [Namekian](https://github.com/DragonballLife/DBL/wiki/Namekian)
+    * [Frost Demon](https://github.com/DragonballLife/DBL/wiki/FrostDemon)
+    * [Kaio](https://github.com/DragonballLife/DBL/wiki/Kaio)
+  * [Limited-Races](https://github.com/DragonballLife/DBL/wiki/LimitedRaces)
+    * [Half Saiyan](https://github.com/DragonballLife/DBL/wiki/HalfSaiyan)
+    * [1/16th Saiyan](https://github.com/DragonballLife/DBL/wiki/SixteenthSaiyan)
+    * [Legendary Saiyan](https://github.com/DragonballLife/DBL/wiki/LSSJ)
+    * [Sphynx](https://github.com/DragonballLife/DBL/wiki/Sphynx)
+    * [Bio Android](https://github.com/DragonballLife/DBL/wiki/BioAndroid)
+    * [Majin](https://github.com/DragonballLife/DBL/wiki/Majin)
 
 [//]: # 
