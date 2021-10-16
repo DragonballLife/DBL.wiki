@@ -1,0 +1,98 @@
+Cat Stomper
+Location: Earth (x264,y321)
+Objective: Kill 5 cats
+Reward: 10SP
+Repeatable: No
+---------------------------------
+The Sacred Water
+Location: Korin's Tower, Earth (x82,y363: Go up the tower)
+Objective: Kill 10 Wolves
+Reward: A drink from the sacred water, which increases SP gain
+Repeatable: No
+---------------------------------
+The Soul Cleanse
+Location: Hell (x239,y143)
+Objective: Kill 10 spirits
+Reward: 25SP
+Repeatable: No
+---------------------------------
+Senzu Wha?
+Location: Korin's Tower, Earth (x82,y363: Go up the tower)
+Objective: Bring Yajirobe a wolf pelt
+Reward: 1 Senzu Bean
+Repeatable: Yearly
+---------------------------------
+Gorilla Genocide?
+Location: Earth (x301,y376)
+Objective: Kill 25 gorillas
+Reward: 2500z
+Repeatable: No
+---------------------------------
+He needs some milk..
+Location: Namek (x275,y489)
+Objective: Bring the Namekian some milk
+Reward: Reputation (Galactic Class/Net Income)
+Repeatable: Yearly
+---------------------------------
+Popo's Challenge
+Location: Lookout, Earth (x82,y363: Go up the tower but fly around korins and keep going)
+Objective: Survive the HBTC the full time
+Reward: 50lb Weights (the less common pair)
+Repeatable: No
+---------------------------------
+The Raisin Guy
+Location: Oasis (x436y335)
+Objective: Bring the dehydrated man some pure water
+Reward: Reputation (Galactic Class/Net Income)
+Repeatable: No
+---------------------------------
+The Namekian Farmer
+Location: Namek (x231y411)
+Objective: Bring some cotton to the farmer
+Reward: 20 cotton seeds
+Repeatable: No
+---------------------------------
+U6's Finest
+Location: Oasis (x244,y444)
+Objective: Win against Caulifla in a fight
+Reward: 50 SP
+Repeatable: No
+---------------------------------
+Hercule's Guilty Pleasure
+Location: Earth (x371,y375)
+Objective: Bring Hercule a pizza
+Reward: 1000z
+Repeatable: Yearly
+---------------------------------
+An Ode to the Past
+Location: Hell (x259,y186)
+Objective: Defeat King Vegeta in a fight
+Reward: 2% base BP 
+Repeatable: Yearly
+---------------------------------
+HBTC Training Session
+Location: HBTC (Right outside the building)
+Objective: Defeat Goku in a fight
+Reward: 4% base BP 
+Repeatable: Yearly
+---------------------------------
+Bulma's Panties?
+Location: Earth(x212,y239)
+Objective: Step 1: Find Oolong in Hercule city. Step 2: Fulfill his request of a roasted carp in exchange for Bulma's panties, then bring them to Bulma
+Reward: 1 Capsule
+Repeatable: No
+---------------------------------
+Bulma's Errand
+Reqs: Bulma's Panties? Completed
+Location: Earth(x212,y239)
+Objective: Bring Bulma some gold ore
+Reward: Reputation (Galactic Class/Net Income)
+Repeatable: No
+---------------------------------
+Bulma's Dinner
+Reqs: Bulma's Errand Completed
+Location: Earth(x212,y239)
+Objective: Bring Bulma a roast
+Reward: Ability to study on her computer
+Repeatable: No
+---------------------------------
