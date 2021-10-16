@@ -1,12 +1,12 @@
 As a part of aging you get a boost called your "incline"
 
-Basically this is a bank of power that builds dependent on what you do from ages 8-12.
+Basically this is a bank of power that builds dependent on what you do from ages 8-13.
 
-You gain twice as much incline from ages 10-12 as you do from 8 to 10. This is so people can worry less about gaining or being dead and work on getting a grav machine and weights.
+You gain twice as much incline from ages 10-13 as you do from 8 to 10. This is so people can worry less about gaining or being dead and work on getting a grav machine and weights.
 
 You do not earn incline while dead but can work on other passives, so a lot of people prefer to die early on and train for a while but it is unnecessary, Incline is just free BP from aging and someone will pass you up easily working on gravity and weights while you worry about incline.
 
-After turning age 12 you start to get this incline BP released to you slowly. It takes about 10 years until you will have claimed 100% of your incline no matter the amount (it gains by a % each tick you're alive and aging) and from there you're basically a full adult. 
+After turning age 13 you start to get this incline BP released to you slowly. It takes about 10 years until you will have claimed 100% of your incline no matter the amount (it gains by a % each tick you're alive and aging) and from there you're basically a full adult. 
 
 Everybody has a certain decline age. After you hit decline, your inclined power will start dropping for about 10 years, at which point you will die of old age.
 
