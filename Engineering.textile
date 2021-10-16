@@ -1,11 +1,8 @@
-(# engineering required) - Name - Materials - Machine
+(engineering required) - Name - Materials - Machine
 
-TIER ZERO (requires 0 engineering)
-
+*TIER ZERO (requires 0 engineering)*
 -Branch(gather from trees)
-
 -Sand(dig while standing on water)
-
 -Stone(gather from the ground)
 -Copper Ore
 -Silver Ore
@@ -19,7 +16,7 @@ TIER ZERO (requires 0 engineering)
 -All color plant materials
 
 
-0-30 TIER ONE
+*0-30 TIER ONE*
 COMPONENTS
 1-Copper bar(1 copper ore at furnace)
 3-Charcoal(5 branches at a fire pit)
@@ -56,7 +53,7 @@ CRAFTS
 15-dye vat(1 type of each dye plant, 5 iron at an anvil)
 20-light armor(5 copper bars, 5 cloth at loom)
 
-30-50 TIER TWO
+*30-50 TIER TWO*
 COMPONETS
 1-Gold bits(Gold bar at a grinder, minting skill so no engineering req but uses grinder)
 30-Gold Bar(1 gold ore at furnace)
@@ -79,7 +76,6 @@ MACHINES
 40-assembler( 6 Steel bars, 1 steel sheet, 5 gold bars)
 40-Range(2 wires, 5 iron bars, 4 copper bars at assembler)
 40-Gem Cutter(10 steel sheets, 15 Iron sheets, 5 gold sheets, 20 copper bars at an Assembler) 
-
 
 CRAFTS
 30-Diamond Pickaxe( 3 steel bars, 2 diamons, 2 handles at anvil)
@@ -105,7 +101,8 @@ CRAFTS
 50-grav(50 wires, 25 steel bars, 15 processors, 10 iron bars at assembler)
 50-dragon radar( 5 wires, 2 steel sheets, 1 processor, 1 uranium at assembler) 
 
-50-75 TIER THREE
+
+*50-75 TIER THREE*
 MACHINES
 55-spacetime compressor(10 wires, 25 processors, 1 uranium, 10 diamonds)
 
