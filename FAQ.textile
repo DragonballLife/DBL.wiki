@@ -1,0 +1,83 @@
+Q:How do I set moves?
+A: You can
+set macros to any letter by clicking options at the bottom right of the screen and then selecting hotkeys. (edited)
+
+Q: What are the default buttons?
+
+I - Talk
+B,V - OOC and Say
+C,X - Transform and Revert
+J,K,L - Meditate, Train, Active Train
+G,H - Power Up, Power Down
+F,Y - Attack, Auto Attack
+U,O - Harvest (Trees, plants, rocks, mining, etc), Fish (must have pole)
+P - Sheath/Unsheath weapon
+Shift G: Transform 
+Shift H: Revert (edited)
+
+Q: How do I train?
+A: You can gain power from meditating and training(least), punching trees(more) or players(most after att speed max) using F, or 
+using active/intense. Active training gains are between hitting trees and players and intense is increased active training at a cost.
+Most skills have individual passives and hidden delay passives that go up as you use them.
+You can also craft training tools such as weights and gravity machines. See "How does gravity work?" below.
+
+Q:How do I gain attacks?
+A: Get skillpoints,Go the bottom of the screen and click stat/skill tree. From here you can go to your race tree and learn stuff
+There is also moves that can be learned from NPCs.
+
+Q: How do I gain SP?
+A: Pretty much any training you do gives SP. Some stuff gives more than others.
+
+Q: How do I raise masterys?
+A: Do things related to the mastery.
+
+Q: What are stats and mods?
+A: Stats are current character attributes like power, strength, etc. Mods are how fast you gain those stats.
+
+Q: How are character builds configured?
+A: The base begins with choice of race, it changes a bit from body size, then you get a trait that slightly
+changes things, then fighting styles finish and different training types gains determine the rest. (edited)
+
+Q: What does each body type do?
+A: Small leans you toward energy, large towards melee, and medium is almost no change but lifespan increases.
+
+Q: What is potential?
+A: Potential is determined at character creation and it determines how much you get from "unlock potential" from the grand elder on
+namek. Theres no way to tell what your potential is, even after unlocking except that after unlocked you will most likely have waaay
+higher stat mods. There are 5 different potential outcomes and some races are locked out of achieving all of them.
+
+Q: Can I build?
+A: Yes go to the bottom right and click the little house icon. From there click a turf to activate it and then push M to build. Click any turf again to deactivate building.
+while walking. Building is free. There is no "Resources" in this game, just zenni as currency and recipes for crafting. (edited)
+
+Q: How to craft?
+A: Right click an item>craft. You have to have the required mastery of the type of item to craft it, also.. In this game there 
+is recipes with stations, similar to minecraft or runescape. You have to get ingradients and stand by the station to craft. 
+Some "tools" act as stations when held such as the wrench. 
+You can make clothes, tools, mine for stuff, Smith, mint zenni, etc.. (edited)
+
+Q: What are fighting styles?
+A: There are 4 different fighting styles.. Turtle, Crane, Sword, and Wolf. You can only learn 1 style so talk to each
+NPC before deciding which to pick. (edited)
+
+Q: How does gravity work? 
+A: Different planets have different gravity, being in gravity higher than your mastery(found in stats) drains your health depending on how much higher it is. You will get higher gains while IN higher gravity and it is dependant on 2 things. 
+1: How high your gravity mastery is as a whole, this increases infinitely so gravity can be the best training in the game, and
+2: How much higher the current gravity is than your mastery. 
+Also, you get very slight permanant gains from gravity training. (edited)
+
+Q: How do I use the HBTC?
+A: You make your way to Earth and find korins tower.. Travel up the tower and fly around korin's (do not enter)
+continue going up into the sky and you will see Kami's lookout. Enter and go into the building to see the HBTC portal.
+You can only train 10 minutes per hour in here. You will want to bring food or something to make sure you wont die as
+the gravitational pressure continually increases that realm. This can be THE best training in the game if you are well prepared. (edited)
+
+Q: What is the difference between Ki Control and Energy Manipulation?
+A: Ki Control mainly effects powerup limit and ranks your overall mastery of Ki. Energy Manipulation controls smaller mechanics like how
+far your ki blasts will travel, how fast you master fly, etc. (edited)
+
+Q: How do I get God Ki?
+A:Meditate FOREVEER and get 75% Ki Control. Alternatively there is nodes in the HBTC that you flyover to collect BP and Ki Control. The forms Third Eye and Mystic also increase Ki Control gain. (edited)
+
+Q:Is the tutorial worth it?
+A: The tutorial is ALWAYS worth it.
