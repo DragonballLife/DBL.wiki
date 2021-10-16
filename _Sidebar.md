@@ -1,5 +1,4 @@
   * [Home](https://github.com/DragonballLife/DBL/wiki)
-  * [Home](https://github.com/DragonballLife/DBL/wiki)
   * [Rebirth](https://github.com/DragonballLife/DBL/Rebirth)
   * [Factions](https://github.com/DragonballLife/DBL/Factions)
   * [Quests](https://github.com/DragonballLife/DBL/Quests)
