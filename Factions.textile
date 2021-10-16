@@ -1,0 +1,18 @@
+FACTIONS:
+Factions are like organizations or groups. There are currently 3 factions in game. Each has a pre-built base with its own location somewhere on the map. 
+
+The Galactic Patrol,  Space: x160, y440
+Frieza Force, Space: x400, y200
+Red Ribbon Army,  On Earths Moon in Space: x100, y260
+
+To join any of the factions you must go to their base and talk to the NPC leader. They will have some sort of quest or entry requirement for you to do to join. 
+
+PLANETARY / FACTION BASE OWNERSHIP:
+On each main planet (Earth, Namek, Frost, Oasis) and each faction base there is a flag located on a 3x3 tile space. To take ownership of a planet or faction base you must be in a faction. You have to click the flag and then battle the spawned NPCs for 10 minutes while the flag is bein captured. This event is ment to be done with help, though it can be solod if you are well prepared. You have to stay within a range of the flag or else you will fail to capture the flag. If the 10min timer ends and you aren't in range, or are KOd, you will fail.
+After capturing the chosen area for your faction, it will show that your faction owns it in the world info tab which can be accessed by clicking the world state icon to the right of your health/etc.
+
+GDP AND DEVELOPING PLANETS:
+You will notice inside the world info tab that each area has a specified z amount next to it, starting at 0.1z. This is that planet/territory's GDP (gross domestic product, or value as a whole), this is how much zenni everyone in the owner faction will gain per tick for owning that area. This amount can be increased by developing the area. So far you can develop the planet by farming or mining on it. The value only goes up a TINY amount but after a long period of time and teamwork you can start earning a decent amount of zenni through ownership. Be careful not to let other factions capture the flag if your faction has developed a planet because the amount will transfer over when they steal it and they will have gained all your factions hard work with it.
+
+RECRUITMENT:
+After owning a faction, the NPC by the flag will be able to teleport people to the faction's base so that they can do the quest to join without having to get a spacepod or help traveling. The bases are in space but have oxygen so you do not need a mask unless you exit to the main space map. Keep this in mind when helping others join your faction.
