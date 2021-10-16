@@ -19,5 +19,6 @@
     * [Farming](https://github.com/DragonballLife/DBL/wiki/Farming)
     * [Cooking](https://github.com/DragonballLife/DBL/wiki/Cooking)
     * [Fishing](https://github.com/DragonballLife/DBL/wiki/Fishing)
+    * [Minting](https://github.com/DragonballLife/DBL/wiki/Minting)
 
 [//]: # 
