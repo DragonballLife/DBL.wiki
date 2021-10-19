@@ -10,6 +10,30 @@ Regen: 1.3x
 Zenkai: 1.5x
 Decline: 50-90 
 
+HALF SAIYAN - Low Class
+BPMod: Randomized between 7x ~ 13x
+StrengthMod: 2x
+DefenseMod: 1x
+SpeedMod: 1.3x
+ForceMod: 1.5x
+Resistance: 1x
+Recovery: 0.9x
+Regen: 1.3x
+Zenkai: 2.5x
+Decline: 30-45
+
+HALF SAIYAN - Elite
+BPMod: Randomized between 11x ~ 17x
+StrengthMod: 1x
+DefenseMod: 1x
+SpeedMod: 1x
+ForceMod: 1x
+Resistance: 1x
+Recovery: 1x
+Regen: 1x
+Zenkai: 2x
+Decline: 30-45
+
 LEGENDARY SAIYAN
 BPMod: Randomized between 20x ~ 25x
 StrengthMod: 1x
@@ -21,7 +45,18 @@ Recovery: 1x
 Regen: 1x
 Zenkai: 3x
 Decline: 30-50
-October 6, 2021
+
+1/16th Saiyan (Goku Jr. type)
+BPMod: Randomized between 2x ~ 8x
+StrengthMod: 0.8x
+DefenseMod: 0.8x
+SpeedMod: 1.3x
+ForceMod: 0.8x
+Resistance: 0.8x
+Recovery: 1.3x
+Regen: 1.3x
+Zenkai: 1.2x
+Decline: 30-45
 
 BIO ANDROID
 BPMod: Randomized between 10x ~ 15x
