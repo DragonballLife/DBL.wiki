@@ -1,0 +1,65 @@
+(0.5 GP) -Meditate for 1 hour
+(0.5 GP) -Meditate for 3 hours
+(0.5 GP) -Meditate for 30 hours
+(0.5 GP) -Meditate for 50 hours
+(1.0 GP) -Meditate for 100 hours
+
+(0.5 GP) -Train for 15mins
+(0.5 GP) -Train for 30mins
+(0.5 GP) -Train for 1 hour
+(0.5 GP) -Train for 5 hours
+(1.0 GP) -Train for 10 hours
+
+(0.5 GP) -Land a normal punch
+(0.5 GP) -Land a normal punch
+(0.5 GP) -Land a normal punch
+(0.5 GP) -Land a normal punch
+(1.0 GP) -Land a normal punch
+
+(0.5 GP) -Survive the HBTC
+(0.5 GP) -Survive the HBTC
+(0.5 GP) -Survive the HBTC
+(0.5 GP) -Survive the HBTC
+(1.0 GP) -Survive the HBTC
+
+(0.5 GP) -Defeat 150 NPCs
+(0.5 GP) -Defeat 500 NPCs
+(0.5 GP) -Defeat 2,000 NPCs
+(0.5 GP) -Defeat 5,000 NPCs
+(1.0 GP) -Defeat 10,000 NPCs
+
+(0.5 GP) -Rebirth 1 Time
+(0.5 GP) -Rebirth 2 times
+(0.5 GP) -Rebirth 5 times
+(0.5 GP) -Rebirth 7 times
+(1.0 GP) -Rebirth 10 times
+
+(0.5 GP) -Complete 10 Quests
+(0.5 GP) -Complete 20 Quests
+(0.5 GP) -Complete 50 Quests
+(0.5 GP) -Complete 75 Quests
+(1.0 GP) -Complete 100 Quests
+
+(0.5 GP) -Make 1 Dragon Ball Wish
+(0.5 GP) -Make 3 Dragon Ball Wishes
+(0.5 GP) -Make 5 Dragon Ball Wishes
+(0.5 GP) -Make 10 Dragon Ball Wishes
+(1.0 GP) -Make 15 Dragon Ball Wishes
+
+(0.5 GP) -Hunt 1 Legendary Animal
+(0.5 GP) -Hunt 5 Legendary Animals
+(0.5 GP) -Hunt 15 Legendary Animals
+(0.5 GP) -Hunt 30 Legendary Animals
+(1.0 GP) -Hunt 50 Legendary Animals
+
+(0.5 GP) -Win 1 Arena Fight
+(0.5 GP) -Win 5 Arena Fights
+(0.5 GP) -Win 15 Arena Fights
+(0.5 GP) -Win 30 Arena Fights
+(1.0 GP) -Win 50 Arena Fights
+
+(0.5 GP) -Send 1 person to prison
+(0.5 GP) -Send 5 people to prison
+(0.5 GP) -Send 15 people to prison
+(0.5 GP) -Send 30 people to prison
+(1.0 GP) -Send 50 people to prison
