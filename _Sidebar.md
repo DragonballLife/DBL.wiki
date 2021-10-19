@@ -3,6 +3,7 @@
   * [Rebirth](https://github.com/DragonballLife/DBL/wiki/Rebirth)
   * [Factions](https://github.com/DragonballLife/DBL/wiki/Factions)
   * [Quests](https://github.com/DragonballLife/DBL/wiki/Quests)
+  * [Galactic-Class](https://github.com/DragonballLife/DBL/wiki/Galactic-Class)
   * [Androids](https://github.com/DragonballLife/DBL/wiki/Androids)
   * [Transformations](https://github.com/DragonballLife/DBL/wiki/Transformations)
   * [Unlimited-Races](https://github.com/DragonballLife/DBL/wiki/Un-limited-Races)
