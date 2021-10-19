@@ -1,6 +1,7 @@
   * [Home](https://github.com/DragonballLife/DBL/wiki)
   * [FAQ](https://github.com/DragonballLife/DBL/wiki/FAQ)
   * [Rebirth](https://github.com/DragonballLife/DBL/wiki/Rebirth)
+    * [Life EXPs](https://github.com/DragonballLife/DBL/wiki/Life-Experiences)
   * [Factions](https://github.com/DragonballLife/DBL/wiki/Factions)
   * [Quests](https://github.com/DragonballLife/DBL/wiki/Quests)
   * [Galactic-Class](https://github.com/DragonballLife/DBL/wiki/Galactic-Class)
