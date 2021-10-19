@@ -5,6 +5,8 @@
   * [Factions](https://github.com/DragonballLife/DBL/wiki/Factions)
   * [Quests](https://github.com/DragonballLife/DBL/wiki/Quests)
   * [Galactic-Class](https://github.com/DragonballLife/DBL/wiki/Galactic-Class)
+    * [Bounties](https://github.com/DragonballLife/DBL/wiki/Bounties)
+    * [Legendary Animals](https://github.com/DragonballLife/DBL/wiki/Legendary-Animals)
   * [Androids](https://github.com/DragonballLife/DBL/wiki/Androids)
   * [Transformations](https://github.com/DragonballLife/DBL/wiki/Transformations)
   * [Unlimited-Races](https://github.com/DragonballLife/DBL/wiki/Un-limited-Races)
