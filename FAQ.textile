@@ -4,7 +4,7 @@ set macros to any letter by clicking options at the bottom right of the screen a
 
 Q: What are the default buttons?
 
-I - Talk
+Y - Talk
 Backslash (\ above enter) - Toggle OOC and Say channel
 Enter - Chat
 Shift G, Shift H- Transform and Revert
