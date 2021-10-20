@@ -80,7 +80,7 @@ Yemma's Fruit
 Location: Hell (Right outside the building)
 Objective: Bring Mez a hell cat tail
 Reward: Yemma's Fruit
-Repeatable: Yearly
+Repeatable: Every 5 years
 ---------------------------------
 Bulma's Panties?
 Location: Earth(x212,y239)
