@@ -82,6 +82,12 @@ Objective: Bring Mez a hell cat tail
 Reward: Yemma's Fruit
 Repeatable: Every 5 years
 ---------------------------------
+Uranium for Copper
+Location: Earth (x269,y452)
+Objective: Bring the miner 1 uranium
+Reward: 10 copper ore
+Repeatable: Yearly
+---------------------------------
 Bulma's Panties?
 Location: Earth(x212,y239)
 Objective: Step 1: Find Oolong in Hercule city. Step 2: Fulfill his request of a roasted carp in exchange for Bulma's panties, then bring them to Bulma
