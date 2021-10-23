@@ -54,7 +54,7 @@ Resistance: 4x
 Recovery: 1.3x
 Regen: 1.25x
 Zenkai: 1.5x
-Decline: 50-80
+Decline: 50-60
 Ascension: 7mil-10mil, requires fusing with another namekian with over half their req.
 
 DEMON CLAN NAMEKIAN - A derivative of Dragon Clan Namekian, so all the mods here are additive to those.
@@ -77,7 +77,7 @@ Resistance: 1x
 Recovery: 1.3x
 Regen: 1.3x
 Zenkai: 0.5x
-Decline: 40-70
+Decline: 40-50
 
 FROST DEMON - COOLER TYPE
 BPMod: Randomized between 12x ~ 16x
@@ -89,7 +89,7 @@ Resistance: 0.5x
 Recovery: 1.4x
 Regen: 1.4x
 Zenkai: 0.8x
-Decline: 40-70 
+Decline: 40-50 
 
 KAIO
 BPMod: Randomized between 10x ~ 12x
@@ -100,5 +100,5 @@ ForceMod: 2x
 Resistance: 1.5x
 Recovery: 1.5x
 Zenkai: 1x
-Decline: 50-80
+Decline: 50-60
 May 18, 2021
