@@ -47,7 +47,7 @@ Zenkai: 1.2x
 Decline: 30-45
 
 SPHYNX
-BPMod: Randomized between 25x ~ 30x
+BPMod: Randomized between 20x ~ 25x
 StrengthMod: 0.1x
 DefenseMod: 0.1x
 SpeedMod: 0.1x
@@ -56,7 +56,7 @@ Resistance: 0.1x
 Recovery: 1.3x
 Regen: 1.3x
 Zenkai: 1.5x
-Decline: 50-90 
+Decline: 50-60 
 
 BIO ANDROID
 BPMod: Randomized between 10x ~ 15x
@@ -71,7 +71,7 @@ Zenkai: 3x
 Decline: 50-80
 
 MAJIN
-BPMod: Randomized between 25x ~ 35x
+BPMod: Randomized between 18x ~ 25x
 StrengthMod: 1x
 DefenseMod: 0.8x
 SpeedMod: 1x
@@ -80,4 +80,4 @@ Resistance: 0.1x
 Recovery: 1.8x
 Regen: 1.8x
 Zenkai: 1x
-Decline: 70-80
+Decline: 50-60
