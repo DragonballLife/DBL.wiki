@@ -1,5 +1,5 @@
 HALF SAIYAN - Low Class
-BPMod: Randomized between 7x ~ 13x
+BPMod: Randomized between 6x ~ 10x
 StrengthMod: 2x
 DefenseMod: 1x
 SpeedMod: 1.3x
@@ -11,7 +11,7 @@ Zenkai: 2.5x
 Decline: 30-45
 
 HALF SAIYAN - Elite
-BPMod: Randomized between 11x ~ 17x
+BPMod: Randomized between 10x ~ 14x
 StrengthMod: 1x
 DefenseMod: 1x
 SpeedMod: 1x
@@ -23,7 +23,7 @@ Zenkai: 2x
 Decline: 30-45
 
 LEGENDARY SAIYAN
-BPMod: Randomized between 20x ~ 25x
+BPMod: Randomized between 18x ~ 23x
 StrengthMod: 1x
 DefenseMod: 1.5x
 SpeedMod: 1x
@@ -35,7 +35,7 @@ Zenkai: 3x
 Decline: 30-50
 
 1/16th Saiyan (Goku Jr. type)
-BPMod: Randomized between 2x ~ 8x
+BPMod: Randomized between 2x ~ 4x
 StrengthMod: 0.8x
 DefenseMod: 0.8x
 SpeedMod: 1.3x
@@ -47,7 +47,7 @@ Zenkai: 1.2x
 Decline: 30-45
 
 SPHYNX
-BPMod: Randomized between 20x ~ 25x
+BPMod: Randomized between 17x ~ 20x
 StrengthMod: 0.1x
 DefenseMod: 0.1x
 SpeedMod: 0.1x
@@ -59,7 +59,7 @@ Zenkai: 1.5x
 Decline: 50-60 
 
 BIO ANDROID
-BPMod: Randomized between 10x ~ 15x
+BPMod: Randomized between 10x ~ 13x
 StrengthMod: 1x
 DefenseMod: 0.8x
 SpeedMod: 1x
@@ -71,7 +71,7 @@ Zenkai: 3x
 Decline: 50-80
 
 MAJIN
-BPMod: Randomized between 18x ~ 25x
+BPMod: Randomized between 13x ~ 17x
 StrengthMod: 1x
 DefenseMod: 0.8x
 SpeedMod: 1x
