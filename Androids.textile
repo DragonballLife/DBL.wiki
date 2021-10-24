@@ -8,7 +8,7 @@ Heres a list of body modifications, their cost, and effect:
 Heart:
 -Cost 1 artifical heart to install
 -Core modification, it's what makes you a "cyborg", needed for all other modifications
-+15 BP Mod
++7 BP Mod
 +50 Max Stamina
 +3decline age (if not in decline already)
 -Disables transforming, including god mode. Can be used after ascending for namekians/humans (pro-gamer move but takes time)
@@ -22,7 +22,7 @@ Heart - Cold Fusion:
 
 Heart - Super Cells:
 -Cost 1 brain chip
--Gives +15 BPMod
+-Gives +13 BPMod
 +2 decline age (if not in decline already)
 -gives the move self destruct
 
