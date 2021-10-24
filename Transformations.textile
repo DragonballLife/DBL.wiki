@@ -29,7 +29,7 @@ Earthling -
 -300% BP only after a painful mastering
 
 -Superhuman gets ascension around 20-24mil
--Gives +30BPMod
+-Gives +20BPMod
 -Can be obtained pre-cyborging 
 
 Frost Demons -
