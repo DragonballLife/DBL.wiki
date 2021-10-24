@@ -1,5 +1,5 @@
 LOW CLASS SAIYAN
-BPMod: Randomized between 8x ~ 11x
+BPMod: Randomized between 5x ~ 9x
 StrengthMod: 3x
 DefenseMod: 1.5x
 SpeedMod: 1.5x
@@ -14,7 +14,7 @@ SSJ2: 5mil - 7.5mil
 SSJ3: 20mil-50mil
 
 ELITE SAIYAN
-BPMod: Randomized between 11x ~ 15x
+BPMod: Randomized between 10x ~ 13x
 StrengthMod: 1x
 DefenseMod: 0.7x
 SpeedMod: 1x
@@ -33,7 +33,7 @@ The native people of Earth. Don't specialize in much, but don't underestimate th
 Superhuman and Triclops have same stats, just different trans route.
 
 EARTHLING
-BPMod: Randomized between 2x ~ 3x
+BPMod: Randomized between 1x ~ 2x
 StrengthMod: 3x
 DefenseMod: 2x
 SpeedMod: 3x
@@ -58,7 +58,7 @@ Decline: 50-60
 Ascension: 7mil-10mil, requires fusing with another namekian with over half their req.
 
 DEMON CLAN NAMEKIAN - A derivative of Dragon Clan Namekian, so all the mods here are additive to those.
-BPMod+: Randomized between 4x ~ 8x
+BPMod+: Randomized between 3x ~ 5x
 StrengthMod+: 2x
 DefenseMod+: 1x
 SpeedMod+: 1x
@@ -68,7 +68,7 @@ Recovery+: 0.3x
 Regen+: 0.25x
 
 FROST DEMON - FRIEZA TYPE
-BPMod: Randomized between 15x ~ 20x
+BPMod: Randomized between 13x ~ 17x
 StrengthMod: 0.5x
 DefenseMod: 0.5x
 SpeedMod: 0.5x
@@ -80,7 +80,7 @@ Zenkai: 0.5x
 Decline: 40-50
 
 FROST DEMON - COOLER TYPE
-BPMod: Randomized between 12x ~ 16x
+BPMod: Randomized between 11x ~ 15x
 StrengthMod: 0.7x
 DefenseMod: 0.7x
 SpeedMod: 0.7x
@@ -92,7 +92,7 @@ Zenkai: 0.8x
 Decline: 40-50 
 
 KAIO
-BPMod: Randomized between 10x ~ 12x
+BPMod: Randomized between 6x ~ 9x
 StrengthMod: 2x
 DefenseMod: 0.5x
 SpeedMod: 4x
