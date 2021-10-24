@@ -32,7 +32,9 @@ As of right now you can put growth points into 7 things. BP, Strength, Defense, 
 Per 1 GP you will get:
 +2BP mod or
 +1  stat mod +100 stat cap in same stat or
-+0.5 tech mod (effects all life skills)
++0.5 tech mod (effects all life skills) or
++10k zenni or
++10 Energy Manip and 0.5 Energy Manip Mod
 
 You will gain +2 ages to your decline age per rebirth.
 After distributing the points you will be teleported to your race spawn. 
