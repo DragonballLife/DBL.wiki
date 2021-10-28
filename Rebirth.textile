@@ -36,6 +36,6 @@ Per 1 GP you will get:
 +10k zenni or
 +10 Energy Manip and 0.5 Energy Manip Mod
 
-You will gain +2 ages to your decline age per rebirth.
+You will gain +3 ages to your decline age per rebirth.
 After distributing the points you will be teleported to your race spawn. 
 Lastly, rebirthing increases your chances to roll a higher potential or a character potential. Per rebirth it adds a 1% chance to the existing chance for these things so it is much much more likely to get a special thing from rebirthing than it is from just making a new character.
