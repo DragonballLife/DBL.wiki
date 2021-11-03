@@ -51,6 +51,7 @@ CRAFTS
 10-wrench(1 silver bar, 1 iron bar)
 11-Punching bag(10 branches, 1 iron bar)
 15-dye vat(1 type of each dye plant, 5 iron at an anvil)
+15-spacepod(10 iron bar 20 silver bar at anvil)
 20-light armor(5 copper bars, 5 cloth at loom)
 
 *30-50 TIER TWO*
@@ -85,7 +86,6 @@ CRAFTS
 35-trunks sword(1 gold sheet, 10 blades, 1 iron bar, 1 copper sheet at anvil)
 35-gohan sword(1 gold sheet, 10 blades, 1 iron bar, 1 copper sheet at anvil)
 40-telecom(1 wire,1 iron bar, 1 copper bar assembler)
-40-spacepod(20 steel sheets, 5 wires, 5 processors, 10 iron bars at assembler)
 40-buster sword(3 gold sheet, 15 blades, 5 iron bar, 1 copper sheet at anvil)
 40-great sword(3 gold sheet, 15 blades, 4 iron bar, 2 copper sheet at anvil)
 40-scouter(5 wires, 3 steel sheets, 1 iron bar, 2 copper sheets at assembler)
