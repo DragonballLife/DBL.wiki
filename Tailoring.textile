@@ -13,6 +13,7 @@ Tailoring lvl - Item Name - Cloth Required
 (2) - Scarf - 2 cloth
 (2) - Shoes - 2 cloth
 (2) - Turban - 2 cloth
+(2) - Belt - 3 cloth
 (3) - Cape - 4 cloth
 (3) - Tank Top- 4 cloth
 (3) - Short Sleeve - 6 cloth
