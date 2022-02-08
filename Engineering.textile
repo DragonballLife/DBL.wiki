@@ -85,6 +85,7 @@ CRAFTS
 35-airmask(2 iron sheets, 3 wires,3 copper bars at assembler)
 35-trunks sword(1 gold sheet, 10 blades, 1 iron bar, 1 copper sheet at anvil)
 35-gohan sword(1 gold sheet, 10 blades, 1 iron bar, 1 copper sheet at anvil)
+40-diamond shovel(5 diamond, 1 handle at anvil)
 40-telecom(1 wire,1 iron bar, 1 copper bar assembler)
 40-buster sword(3 gold sheet, 15 blades, 5 iron bar, 1 copper sheet at anvil)
 40-great sword(3 gold sheet, 15 blades, 4 iron bar, 2 copper sheet at anvil)
