@@ -9,6 +9,7 @@ DBL is a unique Dragonball Z game in the fact that it has a robust crafting syst
 Section 1: Resources/Tools and How to get them.
 
 First we are gonna wanna get a few Branches this can be achieved by using the Harvest verb on a tree, this can be done at any tree you find on the map...usually.
+
 ![](https://cdn.discordapp.com/attachments/942033076685525002/942033131475726336/unknown.png)
 
 Now that we know how to get Branches we are going to craft something....the very amazing and oh so special Handle!! Now this wont get you very much right now besides a little engineering experience but hold on to them because they will be useful later.
