@@ -9,6 +9,9 @@ Recovery: 0.9x
 Regen: 1.3x
 Zenkai: 2.5x
 Decline: 30-45
+SSJ1: 300-500k
+SSJ2: 4mil – 5mil
+SSJ3: 15mil-35mil
 
 HALF SAIYAN - Elite
 BPMod: Randomized between 10x ~ 14x
@@ -21,6 +24,9 @@ Recovery: 1x
 Regen: 1x
 Zenkai: 2x
 Decline: 30-45
+SSJ1: 500-750k
+SSJ2: 4.3mil – 5.5mil
+SSJ3: 16mil-40mil
 
 LEGENDARY SAIYAN
 BPMod: Randomized between 18x ~ 23x
@@ -33,6 +39,8 @@ Recovery: 1x
 Regen: 1x
 Zenkai: 3x
 Decline: 30-50
+SSJ1: 500-750k
+LSSJ/Berserk: 1mil – 12mil
 
 1/16th Saiyan (Goku Jr. type)
 BPMod: Randomized between 2x ~ 4x
@@ -45,6 +53,13 @@ Recovery: 1.3x
 Regen: 1.3x
 Zenkai: 1.2x
 Decline: 30-45
+SSJ Without tail: 50k to 100k
+Ascension Without tail: 3 to 5mil
+With tail: (6% chance)
+SSJ1: 50k-100k
+SSJ2: 5-10mil
+SSJ3: 15-20mil
+Ascension: 35 to 50mil
 
 SPHYNX
 BPMod: Randomized between 17x ~ 20x
