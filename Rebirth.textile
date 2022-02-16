@@ -27,12 +27,11 @@ Your stats will be wiped and your caps will go back to normal per post new char 
 After you create your rebirth, you will go back to the reaper. From here you will be able to distribute your growth points to a few different things(stats, bp, etc.) 
 You dont actually spend growth points, they carry over as they are linked to life experiences and are what drive rebirth to be worth waiting for. Every time you rebirth you will have more control over deciding your character's build is like, as well as being able to push its power further than the character before it (though you'll have to work to become strong again)
 
-As of right now you can put growth points into 7 things. BP, Strength, Defense, Force, Resistance, Speed, and Tech.
+As of right now you can put growth points into 7 things. BP, Strength, Defense, Force, Resistance, Speed, and Energy Manipulation.
 
 Per 1 GP you will get:
 +2BP mod or
 +1  stat mod +100 stat cap in same stat or
-+0.5 tech mod (effects all life skills) or
 +10k zenni or
 +10 Energy Manip and 0.5 Energy Manip Mod
 
