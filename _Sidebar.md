@@ -1,6 +1,6 @@
   * [Home](https://github.com/DragonballLife/DBL/wiki)
   * [FAQ](https://github.com/DragonballLife/DBL/wiki/FAQ)
-  * [Starting Out](https://github.com/DragonballLife/DBL/wiki/Starting-Out)
+  * [Starting Out](https://github.com/DragonballLife/DBL/wiki/Starting-Out---Absolute-Beginner)
     * [Stats](https://github.com/DragonballLife/DBL/wiki/Stats)
   * [Rebirth](https://github.com/DragonballLife/DBL/wiki/Rebirth)
     * [Life EXPs](https://github.com/DragonballLife/DBL/wiki/Life-Experiences)
