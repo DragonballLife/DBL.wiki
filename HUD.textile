@@ -1,0 +1,28 @@
+This page is going to talk about the different things on the HUD, which is the objects around the screen that the player always sees.
+
+First, up to the top left you will notice something similar to this.
+
+!https://cdn.discordapp.com/attachments/942033076685525002/943639959636676668/unknown.png!
+
+The bars are your Health(Green), Wounds(Yellow), Ki(Blue), and Stamina(Orange).
+The text underneath is your current BP, the amount vs your base BP in (%), your current gravity, how much gravity you have mastered, and your location.
+
+The little green diamond under the text is the world state button. It changes color depending on the worlds gains at the time. 
+
+Green = >100% gains
+Blue = 100% gains
+Red = < 100% gains
+
+If you click it, a window will appear that shows more information about the world.
+
+!https://cdn.discordapp.com/attachments/942033076685525002/943641048889053184/unknown.png!
+
+The top part of text shows 
+-The overall gains of the world
+-Whether or not the afterlife portal is open. (This allows dead people to roam the living, and portals open in the AL to visit last death spot)
+-Tax rate (Not relevant yet)
+-Interest rate (How much you gain per month from money in the bank)
+-Server year (for some event tracking)
+
+The middle part shows planetary ownership and their payouts/how developed those planets are. More about this in another guide.
+The bottom shows how many players on, the servers average base BP, and the highest BP.
