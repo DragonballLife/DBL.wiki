@@ -1,0 +1,26 @@
+**HOTKEYS**
+
+Defaults:
+Y - Talk/Interact
+Enter - Chat with chosen output
+\ (above enter) - Toggle chat output between say and world
+I, C - Inventory, Character
+J,K,L - Meditate, Train, Active Train
+G,H - Power Up, Power Down
+Shift + G and H - Transform and Revert
+F - Attack
+U, O - Harvest (Trees, plants, rocks, mining, etc), Fish (must have pole or tail race)
+P - Sheath/Unsheath weapon
+M - Build
+R - Fly (after learning)
+T - Grab
+Q - Target 
+-Hold TAB to run
+-Click items to pick them up, you can also right click>pickup
+-use the scroll wheel on the map to zoom your screen
+-Click the HUD to change the color of your BP/grav
+
+
+You can change your hotkeys by going to the bottom right button "Options" and selecting "Hotkeys"
+There is also an option to set all hotkeys to blank if you'd like to set them up completely.
+Lastly, you can double click any quick slot hotkey (which controls 1-0) to change them quickly as well.
