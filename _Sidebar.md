@@ -2,7 +2,7 @@
   * [FAQ](https://github.com/DragonballLife/DBL/wiki/FAQ)
   * [Starting Out](https://github.com/DragonballLife/DBL/wiki/Starting-Out)
     * [HotKeys](https://github.com/DragonballLife/DBL/wiki/HotKeys)
-    * [Stats](https://github.com/DragonballLife/DBL/wiki/Stats)
+    * [HUD](https://github.com/DragonballLife/DBL/wiki/HUD)
   * [Rebirth](https://github.com/DragonballLife/DBL/wiki/Rebirth)
     * [Life EXPs](https://github.com/DragonballLife/DBL/wiki/Life-Experiences)
   * [Factions](https://github.com/DragonballLife/DBL/wiki/Factions)
