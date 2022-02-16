@@ -7,7 +7,11 @@ First, up to the top left you will notice something similar to this.
 The bars are your Health(Green), Wounds(Yellow), Ki(Blue), and Stamina(Orange).
 The text underneath is your current BP, the amount vs your base BP in (%), your current gravity, how much gravity you have mastered, and your location.
 
-The little green diamond under the text is the world state button. It changes color depending on the worlds gains at the time. 
+The small set of diamonds under the text is the combo bar. You raise this by chaining successful attacks on players or mobs. It gives you increase
+damage depending on how many diamonds you have filled. Up to 25% extra damage can be gained in combat by keeping the combo bar up. Certain ki moves
+also grow in size depending on how full your bar is.
+
+The little green diamond under the combo bar is the world state button. It changes color depending on the worlds gains at the time. 
 
 Green = >100% gains
 Blue = 100% gains
