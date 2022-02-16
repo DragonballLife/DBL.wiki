@@ -42,6 +42,7 @@ CRAFTS
 5-spindle(25 branches)
 5-shovel(1 handle, 5 iron bars at an anvil)
 5-trainee sword(1 handle, 2 blades at anvil)
+10-Scissors(2 silver bar at anvil)
 10-Chest(25 branches 1 gold ore no machine)
 10-silver pickaxe(1 handle, 3 silver bars at an anvil)
 10-Percolator(1 silver bar, 1 copper bar at anvil)
