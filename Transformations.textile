@@ -39,14 +39,6 @@ Frost Demons -
 -Frost demons are somewhat special, they do not have a required BP to move through transformations, instead, you gain more while in lower forms, like training forms basically. 
 -Cooler form 5 is an exception to that rule as it does have a requirement of 8mil BP 
 
-Legendary Saiyan - 
--Gets ikari/wrath state by chance on anger 2 unless youre in SSJ1
--Ikari is 150% base
--Passively regenerates wounds
--Drains at a fixed rate and is not masterable
--LSSJ Gets SSJ1 also, which is like normal SSJ1 (LSSJ coming eventually)
--SSJ is 200% base
-
 Sphynx -
 -Gets Primal State
 -Primal state is 200% base
@@ -55,7 +47,7 @@ Sphynx -
 -After obtaining at-will use, you will be able to master the drain, it is not masterable before 
 
 LSSJ - 
--Gets Ikari, a beginner form that activates on anger
+-Gets Ikari, a beginner form that activates on anger2
 -Gets normal SSJ but it's slightly stronger
 -Gets berserk, this one activates on anger in SSJ, you have to hold it for a period of time to obtain it at will
 !https://cdn.discordapp.com/attachments/942033076685525002/942644741693124628/unknown.png!
