@@ -57,7 +57,8 @@ Zenkai: 1.5x
 Decline: 50-60
 Ascension: 7mil-10mil, requires fusing with another namekian with over half their req.
 
-DEMON CLAN NAMEKIAN - A derivative of Dragon Clan Namekian, so all the mods here are additive to those.
+DEMON CLAN NAMEKIAN - A derivative of Dragon Clan Namekian.
+All of these amounts are added to the base Namekian amounts shown above.
 BPMod+: Randomized between 3x ~ 5x
 StrengthMod+: 2x
 DefenseMod+: 1x
