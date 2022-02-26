@@ -10,7 +10,6 @@ Tailoring lvl - Item Name - Cloth Required
 (1) - Cat Ears - 2 cloth
 (1) - Pants - 2 cloth
 (1) - Panties - 2 cloth
-(2) - Scarf - 2 cloth
 (2) - Shoes - 2 cloth
 (2) - Turban - 2 cloth
 (2) - Belt - 3 cloth
