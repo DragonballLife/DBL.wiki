@@ -20,4 +20,12 @@ Tailoring lvl - Item Name - Cloth Required
 (5) - Gi - 6 cloth
 (8) - Fine Gi - 10 cloth
 (8) - Fine Threads - 25 cloth
-(8) - Suit - 25 cloth
+(13) - Trunks Tanktop - 10 cloth
+(13) - Trunks Pants - 10 cloth
+(13) - Trunks Jacket - 15 cloth
+(18) - Broly Top - 15 cloth
+(18) - Broly Pants - 15 cloth
+(25) - Suit - 25 cloth
+(35) - Goten Top - 30 cloth
+(35) - Goten Pants - 30 cloth
+(35) - Goten Pants 2 - 35 cloth
