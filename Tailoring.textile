@@ -6,24 +6,23 @@ All clothes are made out of cloth at a loom. To make cloth you must turn cotton 
 
 Tailoring lvl - Item Name - Cloth Required
 
-(1) - Wristbands - 2 cloth
-(1) - Cat Ears - 2 cloth
-(1) - Pants - 2 cloth
-(1) - Panties - 2 cloth
-(2) - Shoes - 2 cloth
-(2) - Turban - 2 cloth
-(2) - Belt - 3 cloth
-(3) - Cape - 4 cloth
-(3) - Tank Top- 4 cloth
-(3) - Short Sleeve - 6 cloth
-(5) - Gi - 6 cloth
-(8) - Fine Gi - 10 cloth
-(8) - Fine Threads - 25 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947466255076589619/unknown.png! (1) - Wristbands - 2 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947466472052101130/unknown.png! (1) - Cat Ears - 2 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947466746795819028/unknown.png! (1) - Pants - 2 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947467099058614292/unknown.png! (2) - Shoes - 2 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947467424578551818/unknown.png! (2) - Turban - 2 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947467526621765672/unknown.png! (2) - Belt - 3 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947467633677205524/unknown.png! (3) - Cape - 4 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947467782000353330/unknown.png! (3) - Tank Top- 4 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947467959008362526/unknown.png! (3) - Short Sleeve - 6 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947468102428401664/unknown.png! (5) - Gi - 6 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/947468599021420606/unknown.png! (8) - Fine Threads - 25 cloth
 (13) - Trunks Tanktop - 10 cloth
 (13) - Trunks Pants - 10 cloth
 (13) - Trunks Jacket - 15 cloth
 (18) - Broly Top - 15 cloth
 (18) - Broly Pants - 15 cloth
+(22) - Goku Gi - 25 cloth
 (25) - Suit - 25 cloth
 (35) - Goten Top - 30 cloth
 (35) - Goten Pants - 30 cloth
