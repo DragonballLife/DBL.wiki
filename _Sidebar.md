@@ -10,6 +10,7 @@
   * [Galactic-Class](https://github.com/DragonballLife/DBL/wiki/Galactic-Class)
     * [Bounties](https://github.com/DragonballLife/DBL/wiki/Bounties)
     * [Legendary Animals](https://github.com/DragonballLife/DBL/wiki/Legendary-Animals)
+  * [DragonBalls](https://github.com/DragonballLife/DBL/wiki/Dragonballs)
   * [Androids](https://github.com/DragonballLife/DBL/wiki/Androids)
   * [Transformations](https://github.com/DragonballLife/DBL/wiki/Transformations)
   * [Unlimited-Races](https://github.com/DragonballLife/DBL/wiki/Un-limited-Races)
