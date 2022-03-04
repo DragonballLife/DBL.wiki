@@ -17,16 +17,17 @@ Tailoring lvl - Item Name - Cloth Required
 !https://cdn.discordapp.com/attachments/942033076685525002/947467959008362526/unknown.png! (3) - Short Sleeve - 6 cloth
 !https://cdn.discordapp.com/attachments/942033076685525002/947468102428401664/unknown.png! (5) - Gi - 6 cloth
 !https://cdn.discordapp.com/attachments/942033076685525002/947468599021420606/unknown.png! (8) - Fine Threads - 25 cloth
-(13) - Trunks Tanktop - 10 cloth
-(13) - Trunks Pants - 10 cloth
-(13) - Trunks Jacket - 15 cloth
-(20) - Bojack Banana - 15 cloth
-(20) - Bojack Pants - 15 cloth
-(20) - Bojack Coat - 20 cloth
-(35) - Broly Top - 25 cloth
-(35) - Broly Pants - 25 cloth
-(40) - Goku Gi - 35 cloth
-(50) - Suit - 45 cloth
-(55) - Goten Top - 45 cloth
-(55) - Goten Pants - 45 cloth
-(55) - Goten Pants 2 - 45 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949392366001848320/unknown.png! (13) - Trunks Tanktop - 10 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949392457693544478/unknown.png! (13) - Trunks Pants - 10 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949392564988039188/unknown.png! (13) - Trunks Jacket - 15 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949392674748772402/unknown.png! (20) - Bojack Banana - 15 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949392775630172240/unknown.png! (20) - Bojack Pants - 15 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949392868903108658/unknown.png! (20) - Bojack Coat - 20 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949393242850472007/unknown.png! (35) - Broly Waistband - 20 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949393332537278464/unknown.png! (35) - Broly Top - 25 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949393705968738354/unknown.png! (35) - Broly Pants - 25 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949393956632948836/unknown.png! (40) - Goku Gi - 35 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949394211722129448/unknown.png! (50) - Suit - 45 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949394463611035648/unknown.png! (55) - Goten Top - 45 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949395081067114556/unknown.png! (55) - Goten Pants - 45 cloth
+!https://cdn.discordapp.com/attachments/942033076685525002/949395420596039810/unknown.png! (55) - Goten Pants 2 - 45 cloth
