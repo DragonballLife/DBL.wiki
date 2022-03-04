@@ -20,6 +20,9 @@ Tailoring lvl - Item Name - Cloth Required
 (13) - Trunks Tanktop - 10 cloth
 (13) - Trunks Pants - 10 cloth
 (13) - Trunks Jacket - 15 cloth
+(20) - Bojack Banana - 15 cloth
+(20) - Bojack Pants - 15 cloth
+(20) - Bojack Coat - 20 cloth
 (35) - Broly Top - 25 cloth
 (35) - Broly Pants - 25 cloth
 (40) - Goku Gi - 35 cloth
