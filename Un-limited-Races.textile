@@ -12,6 +12,7 @@ Decline: 35-45
 SSJ1: 500-750k
 SSJ2: 5mil - 7.5mil
 SSJ3: 20mil-50mil
+Tech-Special: Mining, Farming, Fishing
 
 ELITE SAIYAN
 BPMod: Randomized between 10x ~ 13x
@@ -27,6 +28,7 @@ Decline: 35-45
 SSJ1: 1mil-1.2mil
 SSJ2: 7mil - 12mil
 SSJ3: 40mil-50mil 
+Tech-Special: Mining, Farming, Fishing
 
 Earthling
 The native people of Earth. Don't specialize in much, but don't underestimate them.
@@ -43,6 +45,7 @@ Recovery: 0.9x
 Regen: 0.9x
 Zenkai: 1x
 Decline: 30-35
+Tech-Special: Mining, Engineering, Cooking
 
 DRAGON CLAN NAMEKIAN
 BPMod: Randomized between 3x ~ 5x
@@ -56,6 +59,7 @@ Regen: 1.25x
 Zenkai: 1.5x
 Decline: 50-60
 Ascension: 7mil-10mil, requires fusing with another namekian with over half their req.
+Tech-Special: Tailoring, Farming
 
 DEMON CLAN NAMEKIAN - A derivative of Dragon Clan Namekian.
 All of these amounts are added to the base Namekian amounts shown above.
@@ -67,6 +71,7 @@ ForceMod+: 2x
 Resistance+: 1x
 Recovery+: 0.3x
 Regen+: 0.25x
+Tech-Special: Tailoring, Farming
 
 FROST DEMON - FRIEZA TYPE
 BPMod: Randomized between 13x ~ 17x
@@ -79,6 +84,7 @@ Recovery: 1.3x
 Regen: 1.3x
 Zenkai: 0.5x
 Decline: 40-50
+Tech-Special: Minting
 
 FROST DEMON - COOLER TYPE
 BPMod: Randomized between 11x ~ 15x
@@ -91,6 +97,7 @@ Recovery: 1.4x
 Regen: 1.4x
 Zenkai: 0.8x
 Decline: 40-50 
+Tech-Special: Minting
 
 KAIO
 BPMod: Randomized between 6x ~ 9x
@@ -102,4 +109,4 @@ Resistance: 1.5x
 Recovery: 1.5x
 Zenkai: 1x
 Decline: 50-60
-May 18, 2021
+Tech-Special: Tailoring, Cooking
