@@ -22,8 +22,8 @@ Tailoring lvl - Item Name - Cloth Required
 (13) - Trunks Jacket - 15 cloth
 (18) - Broly Top - 15 cloth
 (18) - Broly Pants - 15 cloth
-(22) - Goku Gi - 25 cloth
-(25) - Suit - 25 cloth
-(35) - Goten Top - 30 cloth
-(35) - Goten Pants - 30 cloth
-(35) - Goten Pants 2 - 35 cloth
+(40) - Goku Gi - 35 cloth
+(50) - Suit - 45 cloth
+(55) - Goten Top - 45 cloth
+(55) - Goten Pants - 45 cloth
+(55) - Goten Pants 2 - 45 cloth
