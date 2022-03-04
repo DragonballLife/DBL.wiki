@@ -12,6 +12,7 @@ Decline: 30-45
 SSJ1: 300-500k
 SSJ2: 4mil – 5mil
 SSJ3: 15mil-35mil
+Tech-Special: Tinkering, Fishing
 
 HALF SAIYAN - Elite
 BPMod: Randomized between 10x ~ 14x
@@ -27,6 +28,7 @@ Decline: 30-45
 SSJ1: 500-750k
 SSJ2: 4.3mil – 5.5mil
 SSJ3: 16mil-40mil
+Tech-Special: Tinkering, Fishing
 
 LEGENDARY SAIYAN
 BPMod: Randomized between 18x ~ 23x
@@ -41,6 +43,7 @@ Zenkai: 3x
 Decline: 30-50
 SSJ1: 500-750k
 LSSJ/Berserk: 1mil – 12mil
+Tech-Special: None
 
 1/16th Saiyan (Goku Jr. type)
 BPMod: Randomized between 2x ~ 4x
@@ -60,6 +63,7 @@ SSJ1: 50k-100k
 SSJ2: 5-10mil
 SSJ3: 15-20mil
 Ascension: 35 to 50mil
+Tech-Special: Engineering, Tinkering, Mining
 
 SPHYNX
 BPMod: Randomized between 17x ~ 20x
@@ -72,6 +76,7 @@ Recovery: 1.3x
 Regen: 1.3x
 Zenkai: 1.5x
 Decline: 50-60 
+Tech-Special: Tailoring, Fishing
 
 BIO ANDROID
 BPMod: Randomized between 10x ~ 13x
@@ -84,6 +89,7 @@ Recovery: 1.5x
 Regen: 1.5x
 Zenkai: 3x
 Decline: 50-80
+Tech-Special: Varies
 
 MAJIN
 BPMod: Randomized between 13x ~ 17x
@@ -96,3 +102,4 @@ Recovery: 1.8x
 Regen: 1.8x
 Zenkai: 1x
 Decline: 50-60
+Tech-Special: None
