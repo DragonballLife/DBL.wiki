@@ -6,7 +6,8 @@ All clothes are made out of cloth at a loom. To make cloth you must turn cotton 
 
 
 
-------------COSMETIC ONLY------------
+------------
+COSMETIC ONLY
 Tailoring lvl - Item Name - Cloth Required
 !https://cdn.discordapp.com/attachments/942033076685525002/947466255076589619/unknown.png! (1) - Wristbands - 2 cloth
 !https://cdn.discordapp.com/attachments/942033076685525002/947466472052101130/unknown.png! (1) - Cat Ears - 2 cloth
@@ -35,5 +36,6 @@ Tailoring lvl - Item Name - Cloth Required
 !https://cdn.discordapp.com/attachments/942033076685525002/949395420596039810/unknown.png! (55) - Goten Pants 2 - 45 cloth
 
 
-------------ARMOR------------
+------------
+ARMOR
 (20) - Light Armor - 5 copper bars, 5 cloth at loom
