@@ -38,6 +38,6 @@ COSMETIC ONLY - These do not take an equipment slot and you can equip as many as
 
 ------------
 ARMOR - Can only equip 1 at a time, can be stacked with outfits.
-(10) - Light Armor - 5 copper bars, 5 cloth at loom
-(30) - Medium Armor - 5 silver bars, 10 cloth at loom
-(50) - Light Armor - 5 steel bars, 20 cloth at loom
+!https://cdn.discordapp.com/attachments/942033076685525002/949615182211076116/unknown.png!(10) - Light Armor - 5 copper bars, 5 cloth at loom
+!https://cdn.discordapp.com/attachments/942033076685525002/949615206143766579/unknown.png!(30) - Medium Armor - 5 silver bars, 10 cloth at loom
+!https://cdn.discordapp.com/attachments/942033076685525002/949615249974263848/unknown.png!(50) - Heavy Armor - 5 steel bars, 20 cloth at loom
