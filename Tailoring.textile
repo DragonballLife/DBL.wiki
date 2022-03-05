@@ -8,7 +8,7 @@ How to read reqs:
 Tailoring lvl - Item Name - Material Required
 
 ------------
-COSMETIC ONLY
+COSMETIC ONLY - These do not take an equipment slot and you can equip as many as you'd like.
 !https://cdn.discordapp.com/attachments/942033076685525002/947466255076589619/unknown.png! (1) - Wristbands - 2 cloth
 !https://cdn.discordapp.com/attachments/942033076685525002/947466472052101130/unknown.png! (1) - Cat Ears - 2 cloth
 !https://cdn.discordapp.com/attachments/942033076685525002/947466746795819028/unknown.png! (1) - Pants - 2 cloth
@@ -37,5 +37,5 @@ COSMETIC ONLY
 
 
 ------------
-ARMOR
+ARMOR - Can only equip 1 at a time, can be stacked with outfits.
 (20) - Light Armor - 5 copper bars, 5 cloth at loom
