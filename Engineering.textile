@@ -53,7 +53,6 @@ CRAFTS
 11-Punching bag(10 branches, 1 iron bar)
 15-dye vat(1 type of each dye plant, 5 iron at an anvil)
 15-spacepod(10 iron bar 20 silver bar at anvil)
-20-light armor(5 copper bars, 5 cloth at loom)
 
 *30-50 TIER TWO*
 COMPONETS
