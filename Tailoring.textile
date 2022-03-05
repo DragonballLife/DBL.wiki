@@ -35,6 +35,15 @@ COSMETIC ONLY - These do not take an equipment slot and you can equip as many as
 !https://cdn.discordapp.com/attachments/942033076685525002/949395081067114556/unknown.png! (55) - Goten Pants - 45 cloth
 !https://cdn.discordapp.com/attachments/942033076685525002/949395420596039810/unknown.png! (55) - Goten Pants 2 - 45 cloth
 
+------------
+OUTFITS - Can only equip 1 at a time, obtained by boss events. (for now)
+
+!https://cdn.discordapp.com/attachments/942033076685525002/949636894516477992/unknown.png!Future Trunks Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636821682360340/unknown.png!Bojack Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636747183157258/unknown.png!Broly Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636669118775316/unknown.png!Goten Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636588458115113/unknown.png!Vegeta Training Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636311462084648/unknown.png!Vegeta Battle Set 
 
 ------------
 ARMOR - Can only equip 1 at a time, can be stacked with outfits.
