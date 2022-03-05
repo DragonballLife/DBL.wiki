@@ -38,13 +38,13 @@ COSMETIC ONLY - These do not take an equipment slot and you can equip as many as
 ------------
 OUTFITS - Can only equip 1 at a time, obtained by boss events. (for now)
 
-!https://cdn.discordapp.com/attachments/942033076685525002/949636894516477992/unknown.png!Future Trunks Set
-!https://cdn.discordapp.com/attachments/942033076685525002/949636821682360340/unknown.png!Bojack Set
-!https://cdn.discordapp.com/attachments/942033076685525002/949636747183157258/unknown.png!Broly Set
-!https://cdn.discordapp.com/attachments/942033076685525002/949636669118775316/unknown.png!Goten Set
-!https://cdn.discordapp.com/attachments/942033076685525002/949636588458115113/unknown.png!Vegeta Training Set
-!https://cdn.discordapp.com/attachments/942033076685525002/949636311462084648/unknown.png!Vegeta Battle Set 
-
+!https://cdn.discordapp.com/attachments/942033076685525002/949636894516477992/unknown.png! Future Trunks Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636821682360340/unknown.png! Bojack Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636747183157258/unknown.png! Broly Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636669118775316/unknown.png! Goten Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636588458115113/unknown.png! Vegeta Training Set
+!https://cdn.discordapp.com/attachments/942033076685525002/949636311462084648/unknown.png! Vegeta Battle Set 
+!https://cdn.discordapp.com/attachments/942033076685525002/949657305488715786/unknown.png! Kuro's Tux
 ------------
 ARMOR - Can only equip 1 at a time, can be stacked with outfits.
 !https://cdn.discordapp.com/attachments/942033076685525002/949615182211076116/unknown.png!(10) - Light Armor - 5 copper bars, 5 cloth at loom
