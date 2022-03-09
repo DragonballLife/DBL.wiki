@@ -1,5 +1,5 @@
 Tailoring is a skill that Namekians, Kaios, and Sphynx all excel at. To begin tailoring you will have to get cotton through farming or buying it from another player. After that you will also need a spindle and loom, both of which are easy to get (refer to the engineering guide to see how to get those, or get them from another player.)
-After getting these things you will be set up to start making some clothes. Currently the tailoring system is in need of an overhaul, which will come eventually, but until then here are the items and their requirements.
+After getting these things you will be set up to start making some clothes.
 
 
 All clothes are made out of cloth at a loom. To make cloth you must turn cotton 1 into strings at a spindle, then 5 strings into cloth at a loom.
