@@ -41,6 +41,7 @@ OUTFITS - Can only equip 1 at a time, obtained by boss events. (for now)
 !https://cdn.discordapp.com/attachments/942033076685525002/949636894516477992/unknown.png! Future Trunks Set
 !https://cdn.discordapp.com/attachments/942033076685525002/949636821682360340/unknown.png! Bojack Set
 !https://cdn.discordapp.com/attachments/942033076685525002/949636747183157258/unknown.png! Broly Set
+!https://cdn.discordapp.com/attachments/942033076685525002/950986698454626335/unknown.png! Satan Set
 !https://cdn.discordapp.com/attachments/942033076685525002/949636669118775316/unknown.png! Goten Set
 !https://cdn.discordapp.com/attachments/942033076685525002/949636588458115113/unknown.png! Vegeta Training Set
 !https://cdn.discordapp.com/attachments/942033076685525002/949636311462084648/unknown.png! Vegeta Battle Set 
