@@ -47,6 +47,7 @@ OUTFITS - Can only equip 1 at a time, obtained by boss events. (for now)
 !https://cdn.discordapp.com/attachments/942033076685525002/949636311462084648/unknown.png! Vegeta Battle Set 
 !https://cdn.discordapp.com/attachments/942033076685525002/949657305488715786/unknown.png! Kuro's Tux
 !https://cdn.discordapp.com/attachments/942033076685525002/950697228434038834/unknown.png! Angelic Halo
+
 ------------
 ARMOR - Can only equip 1 at a time, can be stacked with outfits.
 
