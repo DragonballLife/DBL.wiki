@@ -16,3 +16,46 @@ You will notice inside the world info tab that each area has a specified z amoun
 
 RECRUITMENT:
 After owning a faction, the NPC by the flag will be able to teleport people to the faction's base so that they can do the quest to join without having to get a spacepod or help traveling. The bases are in space but have oxygen so you do not need a mask unless you exit to the main space map. Keep this in mind when helping others join your faction.
+
+RANKING UP:
+There's something called rank up points that you can see by talking to your faction leader NPC after joining. If you are qualified to rank up you will upon talking to them as well. There are currently 3 ways to obtain rank up points
+-Capturing flags
+-Participating in capturing a flag with someone else
+-Killing an enemy from the opposing faction
+Once you get enough points and rank up, you will get a new rank title which will show in the faction chat. You will also get a reward depending on which rank you obtained. You start at rank 9 after joining the application quest and work your way to rank 1.
+Here is a list of the ranks and rewards:
+
+RRA
+1-+50 Engineering level cap
+2-Artifical heart
+3-Legendary animal board
+4-Artifical lungs
+5-Capacitor
+6-3 Diamonds(cut)
+7-3 Processors
+8-Wrench
+9-Red ribbon army armor
+
+Frieza Force
+1-50% more payout of GDP
+2-Cryogen
+3-+50 to Minting cap
+4-Reduce flag capture time to 7mins from 10mins
+5-+10k Zenni
+6-Minter
+7-Scouter
+8-Space pod
+9-Frieza force armor
+
+GP
+1-Double bank interest
+2-Double prison timer drop speed
+3-Bounty board
+4-double Cap for gaining bank interest
+5-+3 Galactic rep
+6-+100% bounty payout
+7-Telewatch
+8-+1 Galactic rep
+9-Galactic patrol armor
+
+When you rebirth you will keep your faction, rank and all rewards obtained and can continue working up in the ranks in your next life. You can also leave at any time but you will lose your rank and all non-item rewards. 
